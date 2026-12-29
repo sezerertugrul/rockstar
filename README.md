@@ -30,3 +30,4 @@ daily checkin
 subscriber
 whole 
 holders, stakers
+Rank
