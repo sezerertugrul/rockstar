@@ -33,3 +33,4 @@ holders, stakers
 Rank
 community 
 Mini Apps
+information 
